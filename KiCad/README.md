@@ -1,6 +1,12 @@
 # KiCad Cheat Sheet
 > A practical cheat sheet for KiCad schematic and PCB design.
 
+- [[1] 🔄 General Workflow](#1--general-workflow)
+- [[2] 🔥 Shortcuts](#2--shortcuts)
+- [[3] 🐞 ERC & DRC](#3--erc--drc)
+- [[4] 🧠 Concepts — Schematic](#4--concepts--schematic)
+- [[5] 🧠 Concepts — PCB](#5--concepts--pcb)
+  
 <br>
 
 # [1] 🔄 General Workflow
