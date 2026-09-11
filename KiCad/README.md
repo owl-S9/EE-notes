@@ -321,6 +321,14 @@ Bus ≠ Electrical short
 
 The individual Nets remain separate.
 
+You should add entry wire bus to connected wires to bus.
+
+To label Bus wire, press net label and call it `D[1..6]` (it's bus format label).
+
+Notice that you should label wires connected to bus like D1, D2, D3 ...
+
+Then you can unfold wire from bus by right clicking on bus wire.
+
 <br>
 
 ## Connector
