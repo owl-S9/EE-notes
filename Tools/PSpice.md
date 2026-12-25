@@ -7,7 +7,6 @@
 - [📊 Simulation Profile](#simulation-profile)
 - [🔍 PSpice Probe](#pspice-probe)
 - [⚠️ Common Problems](#common-problems)
-- [💡 Keep in Mind](#keep-in-mind)
 
 <br>
 
@@ -359,35 +358,3 @@ After running a simulation, the Probe window displays the results.
 | No current waveform | Incorrect current marker placement |
 | AC Sweep gives unexpected results | Incorrect AC source magnitude or phase |
 
-### Before Running a Simulation
-
-- [ ] All components are connected correctly.
-- [ ] A valid ground reference exists.
-- [ ] Component values are correct.
-- [ ] Source properties are configured.
-- [ ] Simulation profile is appropriate.
-- [ ] Required markers are placed.
-- [ ] No important simulation errors remain.
-
-<br>
-
-<a id="keep-in-mind"></a>
-# 💡 Keep in Mind
-
-- **Bias Point:** What is the DC operating point?
-- **Transient:** How does the circuit change over time?
-- **AC Sweep:** How does the circuit behave at different frequencies?
-- **DC Sweep:** How does the circuit respond when a DC value changes?
-- **Monte Carlo:** How do component variations affect the circuit?
-
-### Remember
-
-| Analysis | Main Question |
-|---|---|
-| Bias Point | What are the DC voltages and currents? |
-| Transient | What happens over time? |
-| AC Sweep | What happens across frequency? |
-| DC Sweep | What happens when an input changes? |
-| Monte Carlo | How do tolerances affect the results? |
-
-**Design → Configure → Simulate → Observe → Analyze**
