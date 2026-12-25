@@ -1,6 +1,14 @@
 # PSpice Cheat Sheet
 > A practical reference for schematic design and circuit simulation using OrCAD Capture / PSpice.
 
+- [🔄 General Workflow](#-general-workflow)
+- [⌨️ General Shortcuts](#-general-shortcuts)
+- [📐 Schematic](#-schematic)
+- [📊 Simulation Profile](#-simulation-profile)
+- [🔍 PSpice Probe](#-pspice-probe)
+- [⚠️ Common Problems](#-common-problems)
+- [💡 Keep in Mind](#-keep-in-mind)
+
 <br>
 
 # 🔄 General Workflow
