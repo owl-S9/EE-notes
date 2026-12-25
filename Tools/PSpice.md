@@ -1,16 +1,17 @@
 # PSpice Cheat Sheet
 > A practical reference for schematic design and circuit simulation using OrCAD Capture / PSpice.
 
-- [🔄 General Workflow](#-general-workflow)
-- [⌨️ General Shortcuts](#-general-shortcuts)
-- [📐 Schematic](#-schematic)
-- [📊 Simulation Profile](#-simulation-profile)
-- [🔍 PSpice Probe](#-pspice-probe)
-- [⚠️ Common Problems](#-common-problems)
-- [💡 Keep in Mind](#-keep-in-mind)
+- [🔄 General Workflow](#general-workflow)
+- [⌨️ General Shortcuts](#general-shortcuts)
+- [📐 Schematic](#schematic)
+- [📊 Simulation Profile](#simulation-profile)
+- [🔍 PSpice Probe](#pspice-probe)
+- [⚠️ Common Problems](#common-problems)
+- [💡 Keep in Mind](#keep-in-mind)
 
 <br>
 
+<a id="general-workflow"></a>
 # 🔄 General Workflow
 
 ### Circuit Design & Simulation
@@ -49,6 +50,7 @@
 
 <br>
 
+<a id="general-shortcuts"></a>
 # ⌨️ General Shortcuts
 
 | Shortcut | Function |
@@ -70,6 +72,7 @@
 
 <br>
 
+<a id="schematic"></a>
 # 📐 Schematic
 
 ## 1. Place Components
@@ -177,6 +180,7 @@ Usually accessible through:
 
 <br>
 
+<a id="simulation-profile"></a>
 # 📊 Simulation Profile
 
 A Simulation Profile defines how PSpice analyzes the circuit.
@@ -305,6 +309,7 @@ Useful for:
 
 <br>
 
+<a id="pspice-probe"></a>
 # 🔍 PSpice Probe
 
 After running a simulation, the Probe window displays the results.
@@ -339,7 +344,9 @@ After running a simulation, the Probe window displays the results.
 
 <br>
 
+<a id="common-problems"></a>
 # ⚠️ Common Problems
+
 
 | Problem | Possible Cause |
 |---|---|
@@ -364,6 +371,7 @@ After running a simulation, the Probe window displays the results.
 
 <br>
 
+<a id="keep-in-mind"></a>
 # 💡 Keep in Mind
 
 - **Bias Point:** What is the DC operating point?
